@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analysis</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/innerpage.css" />
+</head>
+
+<body>
+  <!-- Nav-Bar-Main -->
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+
+        <!-- Left menu icon -->
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+            <img src="images/menu-bar.svg" alt="menu">
+        </button>
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html" target="_blank">
+            <img src="images/logo.svg" alt="logo" height="30">
+        </a>
+
+        <!-- Main toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        
+        <div class="collapse navbar-collapse mt-2" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto align-items-center gap-2">
+
+                <!-- Search -->
+                <li class="nav-item">
+                    <form class="d-flex">
+                        <button class="btn" type="submit">
+                            <img src="images/search-icon.svg" height="18" width="18">
+                        </button>
+                        <input class="form-control" type="text" placeholder="Search">
+                    </form>
+                </li>
+
+                <!-- Notification -->
+                <li class="nav-item">
+                    <button class="btn">
+                        <img src="images/notification-icon.svg" height="18" width="18">
+                    </button>
+                </li>
+
+                <!-- Profile dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle d-flex align-items-center gap-2" href="#" role="button"
+                        data-bs-toggle="dropdown">
+                        <img src="images/profile.png" height="30" width="30">
+                        Jhon Doe
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#">Logout</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+  <div class="container-fluid">
+    <div class="row">
+      <!-- SideBar -->
+      <div class="col mt-3">
+
+        <div class="collapse show" id="navbarToggleExternalContent" >
+            
+            <div class="container text-left" style="color: #3E3E3E;">
+                <div class="row">
+                    <div class="col-12 mt-3 mb-3">
+                      <a href="dashboard.html" target="_blank">
+                        <button class="btn d-inline-flex align-items-center text-nowrap">
+                          <img src="images/dashboard-default.svg" class="img-fluid" width="20" height="20">
+                          <span>Dashboard</span>
+                        </button>
+                      </a>
+                        
+                    </div>
+
+                    <div class="col-12 mt-3 mb-3">
+                      <button class="btn d-inline-flex align-items-center gap-2 text-nowrap" style="background-color: #FFF3F4;">
+                        <img src="images/graph-active.svg" class="img-fluid" width="20" height="20">
+                        <span>Analysis</span>
+                      </button>
+                        
+                    </div>
+
+                    <div class="col-12 mt-3 mb-3">
+                        <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                            <img src="images/inbox-default.svg" class="img-fluid" width="20" height="20">
+                            <span>Inbox</span>
+                        </button>
+                    </div>
+
+                    <div class="col-12 mt-3 mb-3">
+                        <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                            <img src="images/clock-default.svg" class="img-fluid" width="20" height="20">
+                            <span>History</span>
+                        </button>
+                    </div>
+
+                    <div class="col-12 mt-3 mb-3">
+                        <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                            <img src="images/user-default.svg" class="img-fluid" width="20" height="20">
+                            <span>Users</span>
+                        </button>
+                    </div>
+
+                    <div class="col-12 mt-3 mb-3">
+                        <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                            <img src="images/maintenance-default.svg" class="img-fluid" width="20" height="20">
+                            <span>Maintenance</span>
+                        </button>
+                    </div>
+
+                    <div class="col-12 mt-3 mb-3">
+                        <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                            <img src="images/setting-default.svg" class="img-fluid" width="20" height="20">
+                            <span>Setting</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+      <!-- Main-Content -->
+
+      <div class="col-10" style="background-color: #fafafa">
+        <div class="w-100 px-3">
+          <!-- Analysis-Title -->
+
+          <div class="container m-dash">
+            <nav class="navbar">
+              <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1 fs-2">Analysis</span>
+              </div>
+            </nav>
+          </div>
+
+          <!-- form-container -->
+
+          <div class="form-main px-2">
+            <!-- One-Column -->
+
+            <div class="container-fluid">
+              <div class="row mt-3 mb-3">
+                <nav class="navbar ">
+                  <div class="container-fluid">
+                    <span class="navbar-brand mb-0 h1">One Column</span>
+                  </div>
+                </nav>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="form-floating">
+                  <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                    aria-label="default input example" />
+                  <label for="floatingInput">Name</label>
+                </div>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="form-floating">
+                  <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle form-control d-flex justify-content-left"
+                      style="height: 3.6rem; background-color: white" id="floatingInput" type="button"
+                      data-bs-toggle="dropdown" aria-expanded="false">
+                      <label class="mt-2" for="floatingInput"
+                        style="color: #212529; background-color: white">Dropdown</label>
+                    </button>
+                    <ul class="dropdown-menu form-control">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li>
+                        <a class="dropdown-item" href="#">Another action</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#">Something else here</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="form-floating">
+                  <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                    style="height: 150px"></textarea>
+                  <label for="floatingTextarea2">Comments</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Two-Column -->
+
+            <div class="container-fluid">
+              <div class="row mt-3 mb-3">
+                <nav class="navbar">
+                  <div class="container-fluid">
+                    <span class="navbar-brand mb-0 h1">Two Column</span>
+                  </div>
+                </nav>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" />
+                    <label for="floatingInput">Name</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" value="jhondoe" />
+                    <label for="floatingInput">UserName</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="password" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" />
+                    <label for="floatingInput">Password</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <div class="dropdown">
+                      <button class="btn btn-secondary dropdown-toggle form-control d-flex justify-content-left"
+                        style="height: 3.6rem; background-color: white" id="floatingInput" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        <label class="mt-2" for="floatingInput"
+                          style="color: #212529; background-color: white">Dropdown</label>
+                      </button>
+                      <ul class="dropdown-menu form-control">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li>
+                          <a class="dropdown-item" href="#">Another action</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="#">Something else here</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Three-Column -->
+
+            <div class="container-fluid">
+              <div class="row mt-3 mb-3">
+                <nav class="navbar">
+                  <div class="container-fluid">
+                    <span class="navbar-brand mb-0 h1">Three Column</span>
+                  </div>
+                </nav>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" autofocus />
+                    <label for="floatingInput">Focus</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="password" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" value="jhondoe" />
+                    <label for="floatingInput">Password</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" value="jhondoe" disabled />
+                    <label for="floatingInput">UserName</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Four-Column -->
+
+            <div class="container-fluid">
+              <div class="row mt-3 mb-3">
+                <nav class="navbar">
+                  <div class="container-fluid">
+                    <span class="navbar-brand mb-0 h1">Four Column</span>
+                  </div>
+                </nav>
+              </div>
+
+              <div class="row mt-3 mb-3 ">
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" />
+                    <label for="floatingInput">Designation</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" value="jhondoe" />
+                    <label for="floatingInput">name</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <input class="form-control" type="text" id="floatingInput" placeholder="Name"
+                      aria-label="default input example" value="jhondoe" />
+                    <label for="floatingInput">UserName</label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <div class="form-floating">
+                    <div class="dropdown">
+                      <button class="btn btn-secondary dropdown-toggle form-control d-flex justify-content-left"
+                        style="height: 3.6rem; background-color: white" id="floatingInput" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        <label for="floatingInput" class="mt-2" style="color: #212529; background-color: white">Select</label>
+                      </button>
+                      <ul class="dropdown-menu form-control">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li>
+                          <a class="dropdown-item" href="#">Another action</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="#">Something else here</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Other-Design-Element -->
+
+            <div class="container-fluid justify-content-left">
+              <div class="row col-3">
+                <nav class="navbar">
+                  <div class="container-fluid">
+                    <span class="navbar-brand mb-0 h1">Other Design Element</span>
+                  </div>
+                </nav>
+              </div>
+
+              <!-- file_upload -->
+
+              <div class="row col-3">
+                <div class="container-fluid">
+                  <div class="row">
+                    <nav class="navbar">
+                      <div class="container-fluid">
+                        <span class="navbar-brand mb-0 h3 fs-5">File Upload</span>
+                      </div>
+                    </nav>
+                  </div>
+
+                  <div class="row">
+                    <div class="col">
+                      <button type="button" class="btn btn-outline-danger rounded-pill">
+                        <div class="container">
+                          <img src="images/cloud-upload-icon.svg" alt="upload" />
+                          Upload
+                        </div>
+                        <!-- <img src="images/cloud-upload-icon.svg" alt="upload">
+                                                Upload -->
+                      </button>
+                    </div>
+
+                    <!-- <div class="col mt-1">
+                                            
+                                            <span class="text-nowrap">No item selected</span>
+                                        </div> -->
+                  </div>
+                </div>
+              </div>
+
+              <!-- radio_button -->
+
+              <div class="row col-3">
+                <div class="container-fluid">
+                  <div class="row">
+                    <nav class="navbar">
+                      <div class="container-fluid">
+                        <span class="navbar-brand mb-0 h3 fs-5">Radio Button</span>
+                      </div>
+                    </nav>
+                  </div>
+
+                  <div class="row">
+                    <div class="container-fluid">
+                      <div class="row" style="margin-left: 0.2rem">
+                        <div class="form-check form-check-inline col-5">
+                          <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1" />
+                          <label class="form-check-label text-nowrap" for="radioDefault1">
+                            Option 1
+                          </label>
+                        </div>
+                        <div class="form-check form-check-inline col-5">
+                          <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked />
+                          <label class="form-check-label text-nowrap" for="radioDefault2">
+                            Option 2
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- check_box -->
+
+              <div class="row col-3">
+                <div class="container-fluid">
+                  <div class="row">
+                    <nav class="navbar">
+                      <div class="container-fluid">
+                        <span class="navbar-brand mb-0 h3 fs-5">Check Box</span>
+                      </div>
+                    </nav>
+                  </div>
+
+                  <div class="row">
+                    <div class="container-fluid">
+                      <div class="row" style="margin-left: 0.2rem">
+                        <div class="form-check form-check-inline col-5">
+                          <input class="form-check-input" type="checkbox" id="inlineCheckbox1" value="option1" />
+                          <label class="form-check-label text-nowrap" for="inlineCheckbox1">Option 1</label>
+                        </div>
+                        <div class="form-check form-check-inline col-5">
+                          <input class="form-check-input" type="checkbox" id="inlineCheckbox2" value="option2"
+                            checked />
+                          <label class="form-check-label text-nowrap" for="inlineCheckbox2">Option 2</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- snackbar -->
+
+              <div class="row">
+                <div class="container-fluid">
+                  <div class="row">
+                    <nav class="navbar">
+                      <div class="container-fluid">
+                        <span class="navbar-brand mb-0 h3 fs-5">Snackbar</span>
+                      </div>
+                    </nav>
+                  </div>
+
+                  <div class="row mt-3 mb-3 ">
+                    <div class="col">
+                      <div class="form-control" style="
+                            border: 2px solid var(--bs-danger-border-subtle);
+                          ">
+                        <img src="images/error-icon.svg" alt="error" height="25" width="25" />
+                        This is an error Message
+                      </div>
+                    </div>
+
+                    <div class="col">
+                      <div class="form-control" style="
+                            border: 2px solid var(--bs-primary-border-subtle);
+                          ">
+                        <img src="images/error-icon-blue.svg" alt="error" height="25" width="25" />
+                        This is an information message!
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row mt-3 mb-3 ">
+                    <div class="col">
+                      <div class="form-control" style="
+                            border: 2px solid var(--bs-warning-border-subtle);
+                          ">
+                        <img src="images/warning-icon.svg" alt="error" height="25" width="25" />
+                        This is a warning message!
+                      </div>
+                    </div>
+
+                    <div class="col">
+                      <div class="form-control" style="
+                            border: 2px solid var(--bs-success-border-subtle);
+                          ">
+                        <img src="images/success-icon.svg" alt="error" height="25" width="25" />
+                        This is a Success message!
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <!-- call-to-action -->
+
+              <div class="row">
+                <div class="container-fluid">
+
+                  <div class="row">
+                    <nav class="navbar">
+                      <div class="container-fluid">
+                        <span class="navbar-brand mb-0 h3 fs-5">Call to action</span>
+                      </div>
+                    </nav>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-auto">
+                      <button class="btn btn-danger rounded-pill" type="button">
+                          Primary
+                      </button>
+                    </div>
+
+                    <div class="col-auto">
+                      <button class="btn btn-outline-danger rounded-pill" type="button">
+                          Secondary
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- tab-section -->
+
+              <div class="row">
+                <div class="container-fluid">
+                  <div class="row">
+                    <nav class="navbar">
+                      <div class="container-fluid">
+                        <span class="navbar-brand mb-0 h3 fs-5">Tabs</span>
+                      </div>
+                    </nav>
+                  </div>
+
+                  <div class="row">
+                    <div class="tabs-section">
+                      <ul class="list-group list-group-horizontal">
+                        <li class="list-group-item border-0">
+                          <p>
+                            <button class="btn" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#collapseWidthExample0" aria-expanded="true"
+                              aria-controls="collapseWidthExample">
+                              Tab 1
+                            </button>
+                          </p>
+                        </li>
+                        <li class="list-group-item border-0">
+                          <p>
+                            <button class="btn" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#collapseWidthExample1" aria-expanded="true"
+                              aria-controls="collapseWidthExample">
+                              Tab 2
+                            </button>
+                          </p>
+                        </li>
+                        <li class="list-group-item border-0">
+                          <p>
+                            <button class="btn" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#collapseWidthExample2" aria-expanded="true"
+                              aria-controls="collapseWidthExample">
+                              Tab 3
+                            </button>
+                          </p>
+                        </li>
+                      </ul>
+
+                      <ul class="list-group list-group-horizontal-sm">
+                        <li class="list-group-item">
+                          <div style="min-height: 120px">
+                            <div class="collapse-horizontal collapse show" id="collapseWidthExample0">
+                              <div class="card card-body">
+                                Lorem ipsum dolor, sit amet consectetur
+                                adipisicing elit. Soluta vero quas ipsam
+                                impedit, deleniti ex quisquam quis doloribus
+                                porro ad, distinctio iure illum tempora dolorum
+                                maiores modi veritatis corrupti atque!
+                              </div>
+                            </div>
+                          </div>
+                        </li>
+                        <li class="list-group-item">
+                          <div style="min-height: 120px">
+                            <div class="collapse-horizontal collapse" id="collapseWidthExample1">
+                              <div class="card card-body">
+                                Lorem ipsum dolor sit amet consectetur
+                                adipisicing elit. Natus voluptates accusantium
+                                fugit? Ducimus tempore repudiandae iste ipsum
+                                voluptatum mollitia assumenda adipisci quisquam
+                                placeat dignissimos provident, necessitatibus
+                                consectetur corrupti, quis explicabo?
+                              </div>
+                            </div>
+                          </div>
+                        </li>
+                        <li class="list-group-item">
+                          <div style="min-height: 120px">
+                            <div class="collapse-horizontal collapse" id="collapseWidthExample2">
+                              <div class="card card-body">
+                                Lorem ipsum dolor sit amet consectetur
+                                adipisicing elit. Obcaecati, enim sit illo quos
+                                in culpa dignissimos voluptatum odio dolor! Enim
+                                reiciendis sapiente exercitationem maiores,
+                                deserunt pariatur excepturi necessitatibus
+                                commodi animi?
+                              </div>
+                            </div>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/innerpage.js"></script>
+</body>
+
+</html>

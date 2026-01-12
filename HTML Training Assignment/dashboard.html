@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Nav-Bar-Main -->
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <!-- Left menu icon -->
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+                <img src="images/menu-bar.svg" alt="menu">
+            </button>
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html" target="_blank">
+                <img src="images/logo.svg" alt="logo" height="30">
+            </a>
+
+            <!-- Main toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            
+            <div class="collapse navbar-collapse mt-2" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+
+                    <!-- Search -->
+                    <li class="nav-item">
+                        <form class="d-flex">
+                            <button class="btn" type="submit">
+                                <img src="images/search-icon.svg" height="18" width="18">
+                            </button>
+                            <input class="form-control" type="text" placeholder="Search">
+                        </form>
+                    </li>
+
+                    <!-- Notification -->
+                    <li class="nav-item">
+                        <button class="btn">
+                            <img src="images/notification-icon.svg" height="18" width="18">
+                        </button>
+                    </li>
+
+                    <!-- Profile dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center gap-2" href="#" role="button"
+                            data-bs-toggle="dropdown">
+                            <img src="images/profile.png" height="30" width="30">
+                            Jhon Doe
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+    <div class="container-fluid">
+
+        <div class="row">
+
+
+
+            <!-- SideBar -->
+
+
+            <div class="col mt-3">
+
+                <div class="collapse show" id="navbarToggleExternalContent" >
+                    
+                    <div class="container text-left" style="color: #3E3E3E;">
+                        <div class="row">
+                            <div class="col-12 mt-3 mb-3">
+                                <button class="btn d-inline-flex align-items-center text-nowrap"
+                                    style="background-color: #FFF3F4;">
+                                    <img src="images/dashboard-active.svg" class="img-fluid" width="20" height="20">
+                                    <span>Dashboard</span>
+                                </button>
+                            </div>
+    
+                            <div class="col-12 mt-3 mb-3">
+                                <a href="innerpage.html" target="_blank">
+                                    <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                                        <img src="images/graph-default.svg" class="img-fluid" width="20" height="20">
+                                        <span>Analysis</span>
+                                    </button>
+                                </a>
+                                
+                            </div>
+    
+                            <div class="col-12 mt-3 mb-3">
+                                <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                                    <img src="images/inbox-default.svg" class="img-fluid" width="20" height="20">
+                                    <span>Inbox</span>
+                                </button>
+                            </div>
+    
+                            <div class="col-12 mt-3 mb-3">
+                                <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                                    <img src="images/clock-default.svg" class="img-fluid" width="20" height="20">
+                                    <span>History</span>
+                                </button>
+                            </div>
+    
+                            <div class="col-12 mt-3 mb-3">
+                                <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                                    <img src="images/user-default.svg" class="img-fluid" width="20" height="20">
+                                    <span>Users</span>
+                                </button>
+                            </div>
+    
+                            <div class="col-12 mt-3 mb-3">
+                                <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                                    <img src="images/maintenance-default.svg" class="img-fluid" width="20" height="20">
+                                    <span>Maintenance</span>
+                                </button>
+                            </div>
+    
+                            <div class="col-12 mt-3 mb-3">
+                                <button class="btn d-inline-flex align-items-center gap-2 text-nowrap">
+                                    <img src="images/setting-default.svg" class="img-fluid" width="20" height="20">
+                                    <span>Setting</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- Main-Content -->
+
+            <div class="col-10" style="background-color: #FAFAFA;">
+                <div class="container main">
+
+                    <!-- Dashboard-Container -->
+
+                    <div class="container">
+                        <div class="row m-dash">
+                            <div class="container">
+                                <nav class="navbar">
+                                    <div class="container-fluid">
+                                        <span class="navbar-brand mb-0 h1 fs-2">Dashboard</span>
+                                    </div>
+                                </nav>
+                            </div>
+                        </div>
+                        <div class="row m-card">
+                            <div class="col">
+                                <div class="card w-20 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-md-3 ms-2">
+                                            <img src="images/star.svg" class="img-fluid rounded-start" alt="star"
+                                                height="33" width="33">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title text-nowrap">23,456</h5>
+                                                <p class="card-text text-nowrap"><small class="text-body-secondary">New
+                                                        Products</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card w-20 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-md-3 ms-2">
+                                            <img src="images/new-product.svg" class="img-fluid rounded-start" alt="star"
+                                                height="33" width="33">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title text-nowrap">2345</h5>
+                                                <p class="card-text text-nowrap"><small
+                                                        class="text-body-secondary">Added Products</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card w-20 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-md-3 ms-2">
+                                            <img src="images/total-product.svg" class="img-fluid rounded-start"
+                                                alt="star" height="33" width="33">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title text-nowrap">32,456</h5>
+                                                <p class="card-text text-nowrap"><small
+                                                        class="text-body-secondary">Total Products</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card w-20 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-md-3 ms-2">
+                                            <img src="images/dollar-filled.svg" class="img-fluid rounded-start"
+                                                alt="star" height="33" width="33">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title text-nowrap">5678</h5>
+                                                <p class="card-text text-nowrap"><small
+                                                        class="text-body-secondary">Today's Sale</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card w-20 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-md-3 ms-2">
+                                            <img src="images/money-bag.svg" class="img-fluid rounded-start" alt="star"
+                                                height="33" width="33">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title text-nowrap">33,5342</h5>
+                                                <p class="card-text text-nowrap"><small
+                                                        class="text-body-secondary">Total Sale</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Graph-Container -->
+
+                    <div class="container">
+                        <div class="row">
+
+                            <!-- Simple-Graph -->
+                            <div class="col-8">
+                                <div class="container h-100 rounded-2" style="background-color: white;">
+                                    <nav class="navbar">
+                                        <div class="container-fluid">
+                                            <span class="navbar-brand mb-0 h1">Sale</span>
+
+                                            <ul
+                                                class="list-group list-group-flush list-group-horizontal navbar-nav m-graph-text">
+                                                <li class="nav-item list-group-item">Weekly</li>
+                                                <li class="nav-item list-group-item">Monthly</li>
+                                                <li class="nav-item list-group-item"
+                                                    style="color: #C8242F; text-decoration: underline">Yearly</li>
+                                            </ul>
+
+                                        </div>
+                                    </nav>
+                                    <img src="images/data-graph.png" class="img-fluid" alt="gragh">
+                                </div>
+                            </div>
+
+                            <!-- Pie-Chart -->
+                            <div class="col">
+                                <div class="container text-center rounded-2" style="background-color: white;">
+                                    <div class="row">
+                                        <nav class="navbar">
+                                            <div class="container-fluid">
+                                                <span class="navbar-brand mb-0 h1">Sales By Country</span>
+                                            </div>
+                                        </nav>
+                                    </div>
+
+                                    <div class="row">
+                                        <div>
+                                            <img src="images/pie-chart.svg" class="img-fluid" alt="pie-chart">
+                                        </div>
+                                    </div>
+
+                                    <div class="row d-flex align-items-center justify-content-evenly">
+                                        <ul class="list-group list-group-flush align-items-left justify-content-evenly">
+                                            <ul
+                                                class="list-group list-group-flush list-group-horizontal align-items-left justify-content-left">
+                                                <li class="list-group-item">
+                                                    <img src="images/radio-checked-icon.svg" alt="radio-checked-icon"
+                                                        height="22" width="22">
+                                                    United States of America
+                                                </li>
+                                                <li class="list-group-item">
+                                                    <img src="images/radio-checked-icon-green.svg"
+                                                        alt="radio-checked-icon-green" height="22" width="22">
+                                                    Canada
+                                                </li>
+                                            </ul>
+                                            <ul
+                                                class="list-group list-group-flush list-group-horizontal align-items-left justify-content-lrft">
+                                                <li class="list-group-item" style="width: 65%; text-align: left;">
+                                                    <img src="images/radio-checked-icon-orange.svg"
+                                                        alt="radio-checked-icon-orange" height="22" width="22">
+                                                    Russia
+                                                </li>
+                                                <li class="list-group-item">
+                                                    <img src="images/radio-checked-icon-yellow.svg"
+                                                        alt="radio-checked-icon-yellow" height="22" width="22">
+                                                    India
+                                                </li>
+                                            </ul>
+                                        </ul>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Invoice-Table-Container -->
+
+                    <div class="container-fluid pt-3 mt-3 rounded-2" style="background-color: white;">
+                        <nav class="navbar">
+                            <div class="container-fluid">
+                                <span class="navbar-brand mb-0 h1">Invoices</span>
+
+                                <ul class="list-group list-group-flush list-group-horizontal navbar-nav m-graph-text">
+                                    <li class="nav-item list-group-item" style="color: #C8242F;">View All</li>
+                                </ul>
+
+                            </div>
+                        </nav>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle text-nowrap">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">INVOICE</th>
+                                        <th scope="col">COMPANY NAME</th>
+                                        <th scope="col">EMAIL</th>
+                                        <th scope="col">DUE DATE</th>
+                                        <th scope="col">STATUS</th>
+                                        <th scope="col">AMOUNT</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>651535</td>
+                                        <td>Public Adjusting Firm</td>
+                                        <td>georgia.young@example.com</td>
+                                        <td>24 May, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-paid">Paid</span></td>
+                                        <td>$47,800</td>
+                                    </tr>
+                                    <tr>
+                                        <td>558612</td>
+                                        <td>Other</td>
+                                        <td>jessica.hanson@example.com</td>
+                                        <td>24 May, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-paid">Paid</span></td>
+                                        <td>$98,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>558612</td>
+                                        <td>Vendor</td>
+                                        <td>alma.lawson@example.com</td>
+                                        <td>8 Sep, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-paid">Paid</span></td>
+                                        <td>$20,900</td>
+                                    </tr>
+                                    <tr>
+                                        <td>558612</td>
+                                        <td>Property Management Company</td>
+                                        <td>kenzi.lawson@example.com</td>
+                                        <td>22 Oct, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-paid">Paid</span></td>
+                                        <td>$10,570</td>
+                                    </tr>
+                                    <tr>
+                                        <td>651535</td>
+                                        <td>Subcontractor Company</td>
+                                        <td>jackson.graham@example.com</td>
+                                        <td>1 Feb, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-failed">Failed</span></td>
+                                        <td>$10,200</td>
+                                    </tr>
+                                    <tr>
+                                        <td>653518</td>
+                                        <td>Mortgage Company</td>
+                                        <td>felicia.reid@example.com</td>
+                                        <td>22 Oct, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-pending">Pending</span></td>
+                                        <td>$12,600</td>
+                                    </tr>
+                                    <tr>
+                                        <td>487441</td>
+                                        <td>TPA</td>
+                                        <td>dolores.chambers@example.com</td>
+                                        <td>21 Sep, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-paid">Paid</span></td>
+                                        <td>$11,170</td>
+                                    </tr>
+                                    <tr>
+                                        <td>267400</td>
+                                        <td>Fire Department</td>
+                                        <td>nevaeh.simmons@example.com</td>
+                                        <td>17 Oct, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-failed">Failed</span></td>
+                                        <td>$28,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>449003</td>
+                                        <td>Insurance Carrier</td>
+                                        <td>curtis.weaver@example.com</td>
+                                        <td>21 Sep, 2020</td>
+                                        <td><span class="badge text-bg-secondary badge-paid">Paid</span></td>
+                                        <td>$10,000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- <script src="js/custom.js"></script> -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
